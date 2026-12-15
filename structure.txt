@@ -1,0 +1,44 @@
+Features
+Register students with unique roll numbers.
+Add and manage examination halls.
+Set hall seating capacities.
+Schedule examinations by subject, date, and time.
+Automatically allocate seats to students.
+Prevent duplicate seat allocation.
+Prevent hall double-booking.
+Check available seating capacity.
+View student-wise seating arrangements.
+View hall-wise seating plans.
+Search students by roll number or name.
+Cancel examination allocations.
+Export seating plans to CSV.
+Generate examination summaries.
+Store all records using JSON.
+
+Technologies Used
+Python
+JSON
+CSV
+Object-Oriented Programming
+File Handling
+DateTime
+UUID
+Input Validation
+
+Project Structure
+Examination_Hall_Seating_Manager/
+│
+├── main.py
+├── seating_manager.py
+├── storage.py
+├── validators.py
+│
+├── data/
+│   └── .gitkeep
+│
+├── exports/
+│   └── .gitkeep
+│
+├── requirements.txt
+├── .gitignore
+└── README.md
